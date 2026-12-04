@@ -5,15 +5,16 @@ import { IBM_Plex_Mono } from '@next/font/google';
 const ibmPlexMono = IBM_Plex_Mono({
   subsets: ['latin'],
   variable: '--font-ibm-plex-mono',
-  weight: ['400'],
+  weight: ['400', '500', '600', '700'],
+  style: ['normal', 'italic'],
 });
 
 function MyApp({ Component, pageProps }) {
   return (
     <ThemeProvider enableSystem={true} attribute="class">
-      <main className={`${ibmPlexMono.variable} font-mono`}>
+      <div className={`${ibmPlexMono.variable} font-mono min-h-screen antialiased`}>
         <Component {...pageProps} />
-      </main>
+      </div>
     </ThemeProvider>
   );
 }

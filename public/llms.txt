@@ -1,0 +1,39 @@
+# Mouiz Ahmed (/mo-ēz/)
+
+> Software Engineer in Toronto, Canada.
+
+This file is the plain-text version of https://mouizahmed.com for language models and anyone who would rather not parse a web page.
+
+## About
+
+Computers used to feel like magic. As software ships faster than ever, care and craft often get left behind in the rush for velocity. I try to bring a bit of that feeling back by building thoughtful, reliable software across AI agents, embedded systems, and distributed systems.
+
+I grew up in Toronto and recently finished Software Engineering at [York University](https://www.yorku.ca/), after interning at [Ericsson](https://www.ericsson.com/) and [Chatbase](https://www.chatbase.co/). When I'm not building, I'm usually trying new food, capturing random moments through photography, reading, watching films, maximizing gains through science-based lifting, or playing badminton and volleyball.
+
+Currently open to full-time new grad software engineering roles. Feel free to reach out.
+
+## Projects
+
+- [Workframe](https://getworkframe.com) (Nov 2026 - Present): Truthful AI Resume Tailoring. Tailors resumes to job postings without making anything up, pairing a live PDF editor and keyword-match scoring with a job board indexing 1.2M+ active roles across 28k+ companies. Every suggested edit is checked against the original resume with rule-based guards and a second reviewer model, backed by a synthetic eval suite hitting 99% fabrication detection and 100% extraction recall. Stack: TypeScript, Next.js, PostgreSQL, pg-boss, Stripe, Docker.
+- [Hutch](https://usehutch.dev) (Oct 2026 - Present): Isolated Computers for Coding Agents. Gives every coding agent its own Firecracker microVM or gVisor sandbox on Linux machines you control, managed over mTLS from a CLI and terminal UI. Boxes fork copy-on-write from warm memory and disk snapshots, restoring 10 clones in 272 ms and packing 45 idle agents onto 4 vCPU and 8 GB of RAM, while keeping credentials behind a host proxy and backing up incrementally to S3. Stack: Go, Firecracker, gVisor, KVM, S3, SQLite, mTLS. [Code](https://github.com/mouizahmed/hutch)
+- [ContinuumFS](https://github.com/mouizahmed/continuumFS) (Sep 2026 - Present): Branchable Cloud Filesystem. A Linux FUSE filesystem that gives entire workspaces Git-style branches backed directly by S3-compatible object storage, with no metadata server or database. Content-defined chunking and batched uploads make a 1 MB edit to a 10 GB file 260x faster than Git LFS, cut commit times 7x from 110s to 15s, and let online garbage collection reclaim 90% of storage while mounts coordinate via S3 conditional writes. Stack: Rust, FUSE, S3, Cloudflare R2.
+- [RateThatClass](https://github.com/mouizahmed/ratethatclass) (Feb 2025 - Jun 2025): Course Reviews Web Application. An anonymous university course review platform with instant search, structured ratings, community voting, and moderation, reaching 200+ users and 100+ reviews at peak usage. Powered by 11 custom university scrapers that normalized 60,038 courses into a single PostgreSQL catalog. Stack: Next.js, React, Node.js, Express, Python, PostgreSQL, Docker. [Live](https://ratethatclass.com)
+
+## Experience
+
+- YU Blueprint (Gal Senior Care Foundation): Lead Software Engineer. Toronto, ON. Sep 2025 to Apr 2026. Led a 9-person student team building a WCAG 2.1 AA-compliant fraud prevention platform supporting 100+ concurrent users, standardized GitHub Actions CI/CD and Jest testing (cutting regression defects by 40%), and shipped 25+ features across 12 Agile sprints. https://gsc-foundation.org/
+- Ericsson: Software Engineer Intern (5G Radio Software). Ottawa, ON. Sep 2023 to Aug 2024. Automated off-peak cell and sector power management in Python (-30% radio energy use), built a Grafana/Prometheus/Loki diagnostics platform automating 12+ CLI workflows across 200+ nodes (cutting fault diagnosis from 45 to 15 minutes for 30 engineers), re-engineered Java verification tests (~25% faster), and mentored a new intern. https://www.ericsson.com/
+- Chatbase: Software Engineer Intern (Early Engineering Team). Toronto, ON. May 2023 to Aug 2023. Shipped production chatbot integrations for Shopify, Messenger, and Slack; built automated CSV/JSON conversation exports in TypeScript and PostgreSQL (-30% customer reporting overhead); and developed a React/Zendesk API support portal (-50% ticket resolution time). https://www.chatbase.co/
+- York University: Teaching Assistant (ENG 1101: Renaissance Engineer 1). Toronto, ON. Sep 2021 to Dec 2021. Led weekly tutorials and pod discussions, evaluated ethics case studies and technical communication deliverables under specification grading, and mentored first-year engineering students. https://www.yorku.ca/
+
+## Education
+
+- York University: B.Eng. Software Engineering. Toronto, ON. Sep 2020 to Oct 2026.
+
+## Contact
+
+- [Website](https://mouizahmed.com)
+- [GitHub](https://github.com/mouizahmed)
+- [LinkedIn](https://www.linkedin.com/in/mouizahmed/)
+- [Instagram](https://www.instagram.com/mza.vii/)
+- Email: mouizahmed1@gmail.com
