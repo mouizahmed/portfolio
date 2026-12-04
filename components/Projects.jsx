@@ -47,8 +47,10 @@ const projects = [
     tags: ['Rust', 'FUSE', 'S3', 'Cloudflare R2'],
     description:
       'A Linux FUSE filesystem that gives entire workspaces Git-style branches backed directly by S3-compatible object storage, with no metadata server or database. Content-defined chunking and batched uploads make a 1 MB edit to a 10 GB file 260x faster than Git LFS, cut commit times 7x from 110s to 15s, and let online garbage collection reclaim 90% of storage while mounts coordinate via S3 conditional writes.',
-    videoSrc: '',
-    videoPoster: '',
+    videoSrc: '/ctm-demo.mp4',
+    videoPoster: '/ctm-poster.png',
+    videoSrcLight: '/ctm-demo-light.mp4',
+    videoPosterLight: '/ctm-poster-light.png',
   },
   {
     id: 'ratethatclass',
