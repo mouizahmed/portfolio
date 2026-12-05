@@ -144,7 +144,7 @@ const ExperienceRow = ({ job, open, onToggle, fading, delayMs }) => {
 
       <div id={panelId} className="xp-body" data-open={open}>
         <div className="xp-body-inner">
-          <div className="pb-3.5 pl-3 pr-3 pt-1 sm:pl-[62px]">
+          <div className="pb-3.5 pl-[62px] pr-3 pt-1">
             <p className="type-body">{job.summary}</p>
             {job.bullets?.length > 0 ? (
               <ul className="mt-2 space-y-1.5">

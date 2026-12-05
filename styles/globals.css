@@ -90,17 +90,15 @@ html {
     transition: background-color 140ms ease;
   }
 
-  @media (min-width: 640px) {
-    .xp-item:not(:last-child)::after {
-      content: '';
-      position: absolute;
-      left: 29.5px;
-      top: 28px;
-      height: 100%;
-      width: 1px;
-      @apply bg-[#e6e5ef] dark:bg-[#252331];
-      z-index: 0;
-    }
+  .xp-item:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 29.5px;
+    top: 28px;
+    height: 100%;
+    width: 1px;
+    @apply bg-[#e6e5ef] dark:bg-[#252331];
+    z-index: 0;
   }
 
   .xp-head {
